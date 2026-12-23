@@ -37,10 +37,9 @@
                Catching new fish unlocks new pools, game worlds, and game series to fish in.</p>
 
             <h2>How bites work</h2>
-            <p>When you cast your line, you can get a bite from any fish in the location you're fishing in. At first, you can
-               only fish by series, with all of its fish mixed together. As you catch more unique fish in a series, you'll unlock
-               the ability to focus your efforts on regions (game worlds) in the series, and on pools within each game world.
-               This can help narrow down the odds of getting the fish you're looking for.</p>
+            <p>When you cast your line, you can get a bite from any fish in the location you're fishing in. You can fish any
+               series, world, or pool you've discovered. After catching a fish 5 times, you can target it using
+               <code>!fish [fish name]</code>. This can help narrow down the odds of getting the fish you're looking for.</p>
 
             <h2>How catches work</h2>
             <p>Whether you catch a fish is determined automatically. Every fish has a catch chance. If you're successful, the
@@ -99,11 +98,14 @@
 
             <h2>Commands</h2>
             <ul class="cmds">
-                <li><code>!fish [optional location description]</code> &ndash; Attempts to catch a fish</li>
-                <li><code>!fishlog [optional location description] [optional "by" breakdown]</code> &ndash; Summarizes your
+                <li><code>!fish [optional location description or fish name]</code> &ndash; Attempts to catch a fish
+                    <ul><li>Naming a fish targets it, once you've caught it 5 times</li></ul></li>
+                <li><code>!fishlog [optional location description or fish name] [optional "by" breakdown]</code> &ndash; Summarizes your
                     unique catch progress
                     <ul><li>E.g. <code>!fishlog Stardew Valley by pool</code> tells you your progress for each of the pools in
-                        Stardew Valley</li></ul></li>
+                        Stardew Valley</li>
+                        <li>E.g. <code>!fishlog Goldfish Ancient Greece</code> tells you how many times you've caught that fish,
+                        normal and shiny, with your best ratings. Use it to check your progress toward targeting a fish</li></ul></li>
                 <li><code>!fishdata</code> &ndash; Displays the link to the fish data page</li>
                 <li><code>!fishhelp</code> &ndash; Explains how to start fishing and links to this page</li>
                 <li><code>!fishseries</code> &ndash; Lists the series you've unlocked</li>
