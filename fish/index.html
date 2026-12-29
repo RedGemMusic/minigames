@@ -40,6 +40,9 @@
             <p>When you cast your line, you can get a bite from any fish in the location you're fishing in. You can fish any
                series, world, or pool you've discovered. After catching a fish 5 times, you can target it using
                <code>!fish [fish name]</code>. This can help narrow down the odds of getting the fish you're looking for.</p>
+            <p>Every 10th time you catch a fish (other than legendary fish), your next bite from that fish is guaranteed when
+               you target it with <code>!fish [fish name]</code> or <code>!target [fish name]</code>. These don't expire, and
+               you can save up more than one.</p>
 
             <h2>How catches work</h2>
             <p>Whether you catch a fish is determined automatically. Every fish has a catch chance. If you're successful, the
@@ -69,12 +72,14 @@
                fish bites, caught or not, will use it.</p>
 
             <h2>Moving to a new location</h2>
-            <p>When you want to fish somewhere new, you can do it one of two ways:</p>
+            <p>When you want to fish somewhere new, you can do it one of three ways:</p>
             <ol>
                 <li>Use the <code>!move</code> command, e.g. <code>!move Stardew Valley</code>.
                     <ul><li>This can be used even when you're on cooldown, and is usually the safer way to pick a new location.</li></ul></li>
                 <li>Use the <code>!fish</code> command and name the location, e.g. <code>!fish Stardew Valley</code>. Be aware,
                     though, that this immediately uses your fishing attempt in the new location.</li>
+                <li>Use the <code>!target</code> command to target a fish, e.g. <code>!target Cherry Salmon</code>.
+                    <ul><li>Like <code>!move</code>, this can be used even when you're on cooldown.</li></ul></li>
             </ol>
             <p>Whichever you choose, the game finds the best match for the name you entered. If it's ambiguous which area you
                mean, it asks you to clarify. For example, if you say <code>!fish river</code>, it won't know whether you mean
@@ -86,6 +91,8 @@
             <p>Occasionally, you'll see a notice on the stream that a rare fish is present. Whenever this happens, everyone is
                allowed a cast to attempt it, independent of their normal fishing cooldown. Just type <code>!fish</code> like usual
                and you'll attempt to catch the rare fish, even if you don't have the location unlocked.</p>
+            <p>For the first few seconds after a rare fish appears, you'll hold your cast, giving you a moment to change your
+               bait or target. If you name a fish, e.g. <code>!fish Cherry Salmon</code>, you'll make a normal cast instead.</p>
 
             <h2>What's the point?</h2>
             <p>The fun of the game is whatever you want it to be! You may want to:</p>
@@ -112,6 +119,7 @@
                 <li><code>!fishregions [series]</code> &ndash; Lists the regions you've unlocked within that series</li>
                 <li><code>!fishpools [region]</code> &ndash; Lists the pools you've unlocked within that region</li>
                 <li><code>!move [location description]</code> &ndash; Moves you to the location best matching your input</li>
+                <li><code>!target [fish name]</code> &ndash; Targets the fish best matching your input, once you've caught it 5 times</li>
                 <li><code>!level</code> &ndash; Displays your level and progress to the next level</li>
                 <li><code>!fishrank</code> &ndash; Displays your current rank among fishers and what you need to advance to the next rank</li>
                 <li><code>!fishrankings</code> &ndash; Displays the top fishers</li>
